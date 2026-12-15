@@ -6,19 +6,10 @@
     margin-bottom: 40vh;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     border-radius: 8px;
-
-    display: flex;
-    align-items: center;
-    align-items: center;
-    padding-left: 10px;
-    padding-right: 10px;
-    box-sizing: border-box;
 }
 
 
 .contact-text {
-    padding-left: 20px;
-    padding-right: 20px;
     text-align: center;
 }
 .contact-text h2 {
@@ -26,34 +17,54 @@
 }
 
 .info-container {
-    margin: 0px;
-    padding: 0px;
-    display: inline-block;
-    justify-content: center;
-    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
 
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
 
 .right-side-content, .left-side-content {
-    display: inline-block;
-    border-width: 2px;
-    border-style: solid;
-}
-
-.right-side-content {
-    margin-left: 100px;
-}
-.left-side-content {
-    margin-right: 100px;
+    display: flex;
+    flex-direction: column;
 }
 
 .send-container {
-    padding-left: 20px;
-    padding-right: 20px;
+    grid-column: 1/-1;
     text-align: center;
 }
 
 #form-send {  
-    font-size: 17px;
     font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
+#message {
+    width: 100%;
+    height: 150px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .contact-container {
+        margin: 90px 15px 40px;
+        padding: 15px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .send-container {
+        grid-column: auto;
+    }
+}
+
