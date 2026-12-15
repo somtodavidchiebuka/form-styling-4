@@ -51,6 +51,15 @@ form {
     resize: vertical;
     box-sizing: border-box;
 }
+.dropdown select {
+    width: 100%;
+    padding: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 600px) {
@@ -61,6 +70,7 @@ form {
 
     form {
         grid-template-columns: 1fr;
+        color: rgb(221, 155, 0);
     }
 
     .send-container {

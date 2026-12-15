@@ -61,9 +61,17 @@
                     <form>
                         <div class="left-side-content">
                             <br>
-                            <label for="inquiry">Please select a topic related to your inquiry *</label>
-                            <br>
-                            <input id="inquiry" name="inquiry">
+                            <div class="dropdown">
+                                <label for="inquiry">Please select a topic related to your inquiry *</label>
+                                <br>
+                                <select id="inquiry" name="inquiry">
+                                    <option value="" disabled selected>Select an inquiry</option>
+                                    <option value="General Enquiry">General Enquiry</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Collaboration">Collaboration</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
                             <br>
 
                             <label for="message">Message *</label>
