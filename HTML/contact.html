@@ -8,8 +8,8 @@
         <meta name="author" content="Somto David Chiebuka">
         <meta name="viewport" content="width-device-width, initial-scale=1.0">
         <!-- CSS LINK -->
-        <link href="CSS/home.css" rel="stylesheet">
-        <link href="CSS/contact.css" rel="stylesheet">
+        <link href="/CSS/home.css" rel="stylesheet">
+        <link href="/CSS/contact.css" rel="stylesheet">
         <!-- PAGE FONT LINK -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,11 +24,11 @@
             <!-- NAVIGATION SECTION -->
             <nav>
                 <div class="logo-container">
-                    <img src="project-resources/logo-white.png" alt="logo">
+                    <img src="/project-resources/logo-white.png" alt="logo">
                 </div>
                 <div class="page-nav">
                     <ul>
-                        <li><a href="HTML/home.html" alt="Home Page" >Home</a></li>
+                        <li><a href="/HTML/home.html" alt="Home Page" >Home</a></li>
                         <li><a target="" alt="About Page" >About</a></li>
                         <li><a target="" alt="Skills Page" >Skills</a></li>
                         <li><a target="" alt="Projects Page" >Projects</a></li>
@@ -51,16 +51,50 @@
         </header>
     
         <article>
-            <!-- DESCRIPTION SECTION -->
-            <section class="chapter">
-                <div class="info">
-                    <button>WORK WITH DAVE</button>
-                    <h1>Designs by Dave</h1>
-                    <p>David's portfolio website is an expression of his abilities to
-                        innovate through design. Just as his creations know no bounds, his designs
-                        embrace the same spirit. Elegant, beautiful and functional.
-                    </p>
-                    <p>-this describes the soul of anything Made by Dave.</p>
+            <!-- FORM SECTION -->
+            <section class="contact-container">
+                <div class="info-container">
+                    <div class="contact-text">
+                        <h2>CONTACT US</h2>
+                    </div>    
+
+                    <form>
+                        <div class="left-side-content">
+                            <br>
+                            <label for="inquiry">Please select a topic related to your inquiry *</label>
+                            <br>
+                            <input id="inquiry" name="inquiry">
+                            <br>
+
+                            <label for="message">Message *</label>
+                            <br>
+                            <input type="text" id="message" name="message">
+                            <br>
+                        </div>
+
+                        <div class="right-side-content">
+                            <label for="firstname">First Name *</label>
+                            <br>
+                            <input type="text" id="firstname" name="firstname">
+                            <br>
+
+                            <label for="lastname">Last Name *</label>
+                            <br>
+                            <input type="text" id="lastname" name="lastname">
+                            <br>
+
+                            <label for="email">E-mail *</label>
+                            <br>
+                            <input type="email" id="email" name="email">
+                            <br>
+                        </div>
+                        <div class="send-container">
+                            <br>
+                            <input id="form-send" type="submit" value="Submit">
+                            <br>
+                        <div>
+
+                    </form>
                 </div>
             </section>
         </article>

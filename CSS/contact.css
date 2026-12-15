@@ -1,0 +1,59 @@
+.contact-container {
+    background-color: rgb(64, 16, 13);
+    padding: 20px;
+    margin: 90px auto;
+    max-width: 800px;
+    margin-bottom: 40vh;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+
+.contact-text {
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+.contact-text h2 {
+    font-size: 18px;
+}
+
+.info-container {
+    margin: 0px;
+    padding: 0px;
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.right-side-content, .left-side-content {
+    display: inline-block;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.right-side-content {
+    margin-left: 100px;
+}
+.left-side-content {
+    margin-right: 100px;
+}
+
+.send-container {
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+
+#form-send {  
+    font-size: 17px;
+    font-family: "Montserrat", sans-serif;
+}
