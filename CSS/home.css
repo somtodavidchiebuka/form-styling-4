@@ -374,7 +374,7 @@ footer {
         font-size: 28px;
         color: white;
     }
-    .info p {
+    .chapter .info p {
         font-size: 14px;
         background-color: rgb(64, 16, 13) !important;
     }
